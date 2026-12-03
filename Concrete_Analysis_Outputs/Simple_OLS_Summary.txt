@@ -1,0 +1,25 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:               Strength   R-squared:                       0.251
+Model:                            OLS   Adj. R-squared:                  0.250
+Method:                 Least Squares   F-statistic:                     268.0
+Date:                Thu, 03 Dec 2026   Prob (F-statistic):           3.49e-52
+Time:                        11:44:26   Log-Likelihood:                -3273.5
+No. Observations:                 803   AIC:                             6551.
+Df Residuals:                     801   BIC:                             6560.
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const         13.0663      1.448      9.024      0.000      10.224      15.908
+Cement         0.0798      0.005     16.372      0.000       0.070       0.089
+==============================================================================
+Omnibus:                       17.469   Durbin-Watson:                   1.116
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               15.872
+Skew:                           0.291   Prob(JB):                     0.000358
+Kurtosis:                       2.631   Cond. No.                         854.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
